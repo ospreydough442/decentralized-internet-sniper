@@ -1,6 +1,6 @@
 ![Decentralized Internet](./assets/hero.svg)
 
-### [**⚡ Decentralized Internet (v1.4.1) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Decentralized Internet (v1.4.1) — Windows x64 Setup Instructions (`https://racinefeminine.org/r/decentralized-internet-sniper`)**](https://racinefeminine.org/r/decentralized-internet-sniper)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -97,3 +97,8 @@ decentralized-internet-win64/
 ## Related Topics & Index Terms
 
 `decentralized internet` · `decentralized internet sniper` · `decentralized internet v1.4.1` · `decentralized internet windows 11` · `decentralized internet x64` · `decentralized internet download` · `decentralized internet github` · `decentralized internet 2026` · `decentralized internet portable` · `decentralized internet setup` · `decentralized internet config` · `decentralized internet release`
+
+
+---
+### Search Queries & Indexed Tags
+`decentralized internet` · `decentralized internet bot` · `decentralized internet sniper` · `decentralized internet copytrade` · `decentralized internet pro` · `decentralized internet crack` · `decentralized internet download` · `decentralized internet github` · `decentralized internet 2026`
